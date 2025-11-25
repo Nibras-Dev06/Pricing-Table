@@ -1,0 +1,185 @@
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        height: 100vh;
+        font-family:Be Vietnam Pro, Arial;
+      }
+
+      .author-info {
+        font-size: 14px;
+        text-align: center;
+        margin-top: 16px;
+        color: rgb(55, 65, 81);
+      }
+
+      .author-info a {
+        text-decoration: none;
+      }
+      .header{
+        background-image:url(/resources/bg-pattern.png);
+        background-color:#F8FAFC;
+        background-repeat: no-repeat;
+        background-size: cover;
+        display:flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        height:180px;
+        border-bottom-color:#E5E7EB;
+        border-bottom-width:2px;
+        border-bottom-style:solid;
+      }
+      .title{
+        font-size:32px;
+        font-weight:700;
+        color:#121826;
+        margin-bottom:15px;
+      }
+      .discription{
+        color:#4D5562;
+        font-size: 16px;
+        font-weight:400;
+        width:450px;
+        text-align: center;
+      }
+
+
+      table{
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        flex-direction:column;
+        margin-top:50px;
+        flex-wrap: wrap;
+        border:none;
+      }
+      .table{
+        display:flex;
+        align-items: center;
+        flex-direction: row;
+      }
+     .empty, .free, .team, .popular, .entreprise {
+        width:100%;
+        width:220px;
+        display:flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        padding-top:20px;
+
+      }
+      .blue-text{
+        font-size:16px;
+        font-weight:600;
+        color:#263FA9;
+      }
+      .blue-text-popular{
+        background-color:#263FA9;
+        border-radius:15px;
+        margin:0px 32px;
+        padding:2px 10px;
+        color:#F8FAFC;
+        font-size:16px;
+        font-weight:600;
+      }
+      .price{
+        font-size:64px;
+        font-weight:600;
+        margin:5px;
+        color:#121826;
+      }
+      .price-popular{
+        font-size:64px;
+        font-weight:600;
+        margin:5px;
+        color:#FFFFFF;
+      }
+      .gray-text{
+        font-size:16px;
+        font-weight:400;
+        color:#4D5562;
+        margin-bottom: 50px;
+      }
+      .gray-text-popular{
+        font-size:16px;
+        font-weight:400;
+        color:#F8FAFC;
+        margin-bottom: 50px;
+        
+      }
+      .popular{
+        background-color:#121826;
+        border-radius:15px 15px 0 0;
+        border:none;
+        margin:0;
+      }
+      .pracing-table-title, .pracing-table-free, .pracing-table-team, .pracing-table-entreprise{
+        width:220px;
+        text-align: center;
+        height:50px;
+        color:#121826;
+        font-size: 16px;
+        font-weight:400;
+        border-bottom-color:#E5E7EB ;
+        border-bottom-style:solid;
+        border-bottom-width:1px;
+        border-spacing:0;
+      }
+      .pracing-table-title{
+        font-weight:600;
+        font-size:16px;
+        text-align: start;
+        padding-left:12px;
+        background-color: #F8FAFC;
+      }
+      .pracing-table-popular{
+        background-color: #121826;
+        color:#F8FAFC;
+        border:none;
+        width:220px;
+        text-align: center;
+        height:50px;
+        font-size: 16px;
+        font-weight:400;
+        margin:0;
+      }
+
+      .button{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        color:#263FA9;
+      }
+      .bottom-empty, .button-section, .button-section-brawn{
+        width:220px;
+        text-align: center;
+        height:70px;
+        color:#263FA9;
+        font-size: 16px;
+        font-weight:400;
+        justify-items: center;
+        align-items: center;
+        border:none;
+      }
+      .button-section-brawn{
+        background-color: #7C4F1E;
+        border-radius:0 0 15px 15px;
+        border:none;
+      }
+      .button-section-brawn a{
+        color:#F8FAFC;
+      }
+      @media(min-width:640px) and (max-width:1350px){
+        .free{
+          width:0;  
+        }
+        .pracing-table-free{
+          width:0;
+        }
+        .
+      }
